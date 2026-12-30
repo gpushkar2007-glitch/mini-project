@@ -1,8 +1,12 @@
 Add your name.
 1. G Pushkar
+Implemented Report Item Form---
+create js/gorm.js
+Validate required fields.
+Add new items to the application.
+Branch:feature/report-form
 Team member 
 2. Manoj
-nothing to do 
 Demo_app:
 -------campus-Lost-and-Found website map------
 A simple website where college students can:
